@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f0f2f5; 
+}
+
+.contenedor-centrado {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+.tarjeta {
+    width: 300px;
+    background-color: #ffffff; 
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    
+    display: flex; 
+    flex-direction: column; 
+}
+
+.tarjeta-imagen {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+}
+
+.tarjeta-cuerpo {
+    padding: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.tarjeta-titulo {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: #1a2a47; 
+    font-size: 1.5em;
+}
+
+.tarjeta-texto {
+    text-align: center;
+    color: #5a667b;
+    margin-bottom: 25px;
+}
+
+.tarjeta-boton {
+    background-color: #ffc107;
+    color: #1a2a47;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.tarjeta-boton:hover {
+    background-color: #e0a800; 
+}
